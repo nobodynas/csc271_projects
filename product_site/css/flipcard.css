@@ -48,3 +48,38 @@ I basically just followed that and made some adjustments. Now users can see popu
 .flipcard:hover {
     transform: rotateY(180deg);
 }
+
+/* screen handling for the flipcards on mobile */
+@media (max-width: 600px) {
+    .card-aligned-alternate {
+        box-sizing: border-box;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .card-aligned-alternate table {
+        display: block;
+        width: 100%;
+    }
+
+    .card-aligned-alternate tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .card-aligned-alternate td {
+        min-width: 0;
+        padding: 0;
+    }
+
+    .flipcard-container {
+        width: 100%;
+    }
+
+    .flipcard {
+        width: 100%;
+        max-width: 200px;
+        margin: 0 auto;
+    }
+}
