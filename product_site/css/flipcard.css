@@ -92,4 +92,8 @@ I basically just followed that and made some adjustments. Now users can see popu
         max-width: 200px;
         margin: 0 auto;
     }
+
+    .back p {
+        font-size: 20px;
+    }
 }
