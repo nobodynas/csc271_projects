@@ -53,6 +53,7 @@ I basically just followed that and made some adjustments. Now users can see popu
 @media (max-width: 600px) {
     .card-aligned-alternate {
         box-sizing: border-box;
+        width: auto;
         margin-left: 0;
         margin-right: 0;
     }
@@ -60,21 +61,30 @@ I basically just followed that and made some adjustments. Now users can see popu
     .card-aligned-alternate table {
         display: block;
         width: 100%;
+        max-width: 100%;
+    }
+
+    .card-aligned-alternate tbody {
+        display: block;
+        width: 100%;
     }
 
     .card-aligned-alternate tr {
         display: grid;
+        width: 100%;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
     .card-aligned-alternate td {
+        display: block;
         min-width: 0;
         padding: 0;
     }
 
     .flipcard-container {
         width: 100%;
+        min-width: 0;
     }
 
     .flipcard {
