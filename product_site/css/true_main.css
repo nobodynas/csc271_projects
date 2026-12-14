@@ -141,10 +141,35 @@ a:hover {
     color: black;
 }
 
+#video-table table,
+#tutorial-image-table table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+#video-table th,
+#video-table td {
+    padding: 8px 6px;
+}
+
+#video-table iframe {
+    display: block;
+    width: 100%;
+    max-width: 426px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+}
+
 #tutorial-image-table td {
-    padding: 8px 25px;
-    width: 250px;
+    padding: 8px;
+    width: auto;
     text-align: center;
+}
+
+#tutorial-image-table td img {
+    width: 100%;
+    max-width: 250px;
 }
 
 /* Responsive Web Design */
@@ -161,7 +186,13 @@ a:hover {
  
   .card-aligned, .card-aligned-alternate {
    font-size: 30px;
-   width: 100%
+   width: auto;
+   box-sizing: border-box;
+  }
+
+  #tutorial-image-table th,
+  #tutorial-image-table td {
+   font-size: 16px;
   }
  
 }
